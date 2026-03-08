@@ -5,10 +5,6 @@ from agent import agent
 import time
 import os
 
-from config import DOWNLOADS_DIR
-print(DOWNLOADS_DIR)
-print(DOWNLOADS_DIR.exists())
-
 class DownloadsHandler(FileSystemEventHandler):
     def on_created(self, event):
         if event.is_directory:
